@@ -23,7 +23,7 @@ To get started with Coin Sniper Bot, follow these steps:
 
 1. Clone the repository:
     ```sh
-    git clone https://github.com/EthanGreen-sol/Sniper-Calls-Bot.git
+    git clone https://github.com/liamcartersol/Coin-Sniper-Bot.git
     ```
 
 2. Install the required dependencies:

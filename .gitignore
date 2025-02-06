@@ -99,7 +99,6 @@ ENV/
 .mypy_cache/
 
 # IDE
-.vscode/
 .idea
 .gitpod.yml
 
@@ -131,4 +130,5 @@ logs
 cython_debug/
 
 # dev env
-.env
+config.bat
+node_modules
